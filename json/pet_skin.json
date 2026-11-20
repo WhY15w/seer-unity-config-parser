@@ -15798,7 +15798,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 1,
             "Type": 2,
             "Year": 2026
           }
@@ -15860,10 +15860,10 @@
         "Type": 3
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 883,
-        "Jumptarget": 114153,
+        "Jumptarget": 0,
         "MonID": 4605,
         "Name": "甘落清心·欧根尼克",
         "SkinKind": [
@@ -15878,10 +15878,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 884,
-        "Jumptarget": 114153,
+        "Jumptarget": 0,
         "MonID": 4468,
         "Name": "鼎镇绛河·嬴政",
         "SkinKind": [
@@ -15914,10 +15914,10 @@
         "Type": 0
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 886,
-        "Jumptarget": 114178,
+        "Jumptarget": 0,
         "MonID": 4500,
         "Name": "灵祈万象·武心婵",
         "SkinKind": [
@@ -15932,10 +15932,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 887,
-        "Jumptarget": 114178,
+        "Jumptarget": 0,
         "MonID": 4421,
         "Name": "圣贯宙合·赵云",
         "SkinKind": [
@@ -15950,10 +15950,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 888,
-        "Jumptarget": 114184,
+        "Jumptarget": 0,
         "MonID": 3311,
         "Name": "小小灵神",
         "SkinKind": [
@@ -15986,10 +15986,10 @@
         "Type": 18
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 890,
-        "Jumptarget": 2,
+        "Jumptarget": 0,
         "MonID": 4663,
         "Name": "墨意千峰·关银屏",
         "SkinKind": [
@@ -16020,6 +16020,60 @@
           }
         ],
         "Type": 2
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 892,
+        "Jumptarget": 114188,
+        "MonID": 4969,
+        "Name": "星际信使·米铃娜",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 893,
+        "Jumptarget": 114190,
+        "MonID": 3396,
+        "Name": "夜宴余杯·潘多拉",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 16
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 894,
+        "Jumptarget": 2,
+        "MonID": 3613,
+        "Name": "茉蕊儿",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 0
       }
     ]
   }
