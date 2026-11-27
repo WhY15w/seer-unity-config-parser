@@ -4026,7 +4026,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -5034,7 +5034,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -6546,7 +6546,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -7032,7 +7032,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -9696,7 +9696,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10110,7 +10110,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10632,7 +10632,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10643,14 +10643,14 @@
         "Go": "",
         "GoType": "",
         "ID": 593,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4275,
         "Name": "蝶语蔷薇·莫伊莱",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10661,14 +10661,14 @@
         "Go": "",
         "GoType": "",
         "ID": 594,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4498,
         "Name": "幻梦一吻·弗丽嘉",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10679,14 +10679,14 @@
         "Go": "",
         "GoType": "",
         "ID": 595,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 3964,
         "Name": "炼狱归来·辛",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -10697,14 +10697,14 @@
         "Go": "",
         "GoType": "",
         "ID": 596,
-        "Jumptarget": 0,
+        "Jumptarget": 114192,
         "MonID": 4422,
         "Name": "咒源追猎·东辉",
         "SkinKind": [
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }
@@ -16050,7 +16050,7 @@
           {
             "ID": 1,
             "LifeTime": 0,
-            "SkinType": 0,
+            "SkinType": 29,
             "Type": 2,
             "Year": 0
           }

@@ -120145,6 +120145,41 @@
       },
       {
         "BaseAttriValue": [
+          0,
+          2,
+          4,
+          2,
+          3,
+          9
+        ],
+        "Connect": 0,
+        "Des": "黄月英专属全能刻印",
+        "EffectDes": "防御2/25,特攻4/45,特防2/25,速度3/35,体力9/90",
+        "Grade": 5,
+        "Hide": 0,
+        "ID": 42743,
+        "Level": 100,
+        "Max": 99,
+        "MaxAttriValue": [
+          0,
+          25,
+          45,
+          25,
+          35,
+          90
+        ],
+        "MintmarkClass": 0,
+        "MonsterID": [
+          4971
+        ],
+        "Quality": 5,
+        "Rare": 1,
+        "Rarity": 0,
+        "TotalConsume": 0,
+        "Type": 3
+      },
+      {
+        "BaseAttriValue": [
           4,
           2,
           0,
