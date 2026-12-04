@@ -15968,10 +15968,10 @@
         "Type": 3
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 889,
-        "Jumptarget": 114183,
+        "Jumptarget": 0,
         "MonID": 3311,
         "Name": "曙光星律·圣光灵神",
         "SkinKind": [
@@ -16004,10 +16004,10 @@
         "Type": 3
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 891,
-        "Jumptarget": 114017,
+        "Jumptarget": 0,
         "MonID": 4355,
         "Name": "日蚀·终末大天使",
         "SkinKind": [
@@ -16022,10 +16022,10 @@
         "Type": 2
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 892,
-        "Jumptarget": 114188,
+        "Jumptarget": 0,
         "MonID": 4969,
         "Name": "星际信使·米铃娜",
         "SkinKind": [
@@ -16040,10 +16040,10 @@
         "Type": 3
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 893,
-        "Jumptarget": 114190,
+        "Jumptarget": 0,
         "MonID": 3396,
         "Name": "夜宴余杯·潘多拉",
         "SkinKind": [
@@ -16058,10 +16058,10 @@
         "Type": 16
       },
       {
-        "Go": "app/FinalActivityPanel",
-        "GoType": "module",
+        "Go": "",
+        "GoType": "",
         "ID": 894,
-        "Jumptarget": 2,
+        "Jumptarget": 0,
         "MonID": 3613,
         "Name": "茉蕊儿",
         "SkinKind": [
@@ -16074,6 +16074,42 @@
           }
         ],
         "Type": 0
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 895,
+        "Jumptarget": 2,
+        "MonID": 4870,
+        "Name": "谐声先知·康迪亚克",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 896,
+        "Jumptarget": 114193,
+        "MonID": 3847,
+        "Name": "究梦旅人·天循",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 0,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 3
       }
     ]
   }

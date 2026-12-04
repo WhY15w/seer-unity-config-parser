@@ -431917,6 +431917,15 @@
               "Rec": 1,
               "Tag": 0
             }
+          ],
+          "SpMove": [
+            {
+              "Id": 29535,
+              "LearningLv": 0,
+              "Rec": 0,
+              "Tag": 2,
+              "tag": 0
+            }
           ]
         },
         "PetClass": 2319,
@@ -483198,6 +483207,15 @@
               "Rec": 1,
               "Tag": 0
             }
+          ],
+          "SpMove": [
+            {
+              "Id": 29536,
+              "LearningLv": 0,
+              "Rec": 0,
+              "Tag": 2,
+              "tag": 0
+            }
           ]
         },
         "PetClass": 2672,
@@ -488196,6 +488214,15 @@
               "LearningLv": 61,
               "Rec": 1,
               "Tag": 0
+            }
+          ],
+          "SpMove": [
+            {
+              "Id": 38671,
+              "LearningLv": 0,
+              "Rec": 0,
+              "Tag": 3,
+              "tag": 0
             }
           ]
         },
@@ -520626,6 +520653,15 @@
               "LearningLv": 61,
               "Rec": 1,
               "Tag": 4
+            }
+          ],
+          "SpMove": [
+            {
+              "Id": 38672,
+              "LearningLv": 0,
+              "Rec": 0,
+              "Tag": 4,
+              "tag": 0
             }
           ]
         },
@@ -560054,6 +560090,15 @@
               "LearningLv": 61,
               "Rec": 1,
               "Tag": 4
+            }
+          ],
+          "SpMove": [
+            {
+              "Id": 29534,
+              "LearningLv": 0,
+              "Rec": 0,
+              "Tag": 1,
+              "tag": 0
             }
           ]
         },
@@ -612920,6 +612965,141 @@
         "Support": 0,
         "Transform": 0,
         "Type": 50,
+        "Vip": 0,
+        "isFlyPet": 0,
+        "isRidePet": 0
+      },
+      {
+        "Atk": 70,
+        "CharacterAttrParam": 4,
+        "Combo": 0,
+        "Def": 112,
+        "DefName": "师澜",
+        "EvolvFlag": 0,
+        "EvolvesTo": 0,
+        "EvolvingLv": 0,
+        "ExtraMoves": {
+          "Move": [
+            {
+              "Id": 38670,
+              "LearningLv": 76,
+              "Rec": 0,
+              "Tag": 0
+            }
+          ]
+        },
+        "FreeForbidden": 1,
+        "Gender": 1,
+        "HP": 170,
+        "ID": 4973,
+        "LearnableMoves": {
+          "Move": [
+            {
+              "Id": 10001,
+              "LearningLv": 1,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 20168,
+              "LearningLv": 5,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 10538,
+              "LearningLv": 9,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 20618,
+              "LearningLv": 13,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 14290,
+              "LearningLv": 17,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 38668,
+              "LearningLv": 21,
+              "Rec": 1,
+              "Tag": 1
+            },
+            {
+              "Id": 20527,
+              "LearningLv": 25,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 11125,
+              "LearningLv": 29,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 23745,
+              "LearningLv": 33,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 10527,
+              "LearningLv": 37,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 23746,
+              "LearningLv": 41,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 16796,
+              "LearningLv": 45,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 29532,
+              "LearningLv": 49,
+              "Rec": 1,
+              "Tag": 2
+            },
+            {
+              "Id": 23747,
+              "LearningLv": 53,
+              "Rec": 0,
+              "Tag": 0
+            },
+            {
+              "Id": 29533,
+              "LearningLv": 57,
+              "Rec": 1,
+              "Tag": 3
+            },
+            {
+              "Id": 38669,
+              "LearningLv": 61,
+              "Rec": 1,
+              "Tag": 4
+            }
+          ]
+        },
+        "PetClass": 3634,
+        "RealId": 0,
+        "SpAtk": 136,
+        "SpDef": 112,
+        "Spd": 135,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 20,
         "Vip": 0,
         "isFlyPet": 0,
         "isRidePet": 0
@@ -707741,6 +707921,56 @@
         "ID": 1400894,
         "PetClass": 0,
         "RealId": 3322,
+        "SpAtk": 0,
+        "SpDef": 0,
+        "Spd": 0,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 0,
+        "Vip": 0,
+        "isFlyPet": 0,
+        "isRidePet": 0
+      },
+      {
+        "Atk": 0,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 0,
+        "DefName": "谐声先知·康迪亚克",
+        "EvolvFlag": 0,
+        "EvolvesTo": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 0,
+        "Gender": 0,
+        "HP": 0,
+        "ID": 1400895,
+        "PetClass": 0,
+        "RealId": 0,
+        "SpAtk": 0,
+        "SpDef": 0,
+        "Spd": 0,
+        "Support": 0,
+        "Transform": 0,
+        "Type": 0,
+        "Vip": 0,
+        "isFlyPet": 0,
+        "isRidePet": 0
+      },
+      {
+        "Atk": 0,
+        "CharacterAttrParam": 0,
+        "Combo": 0,
+        "Def": 0,
+        "DefName": "究梦旅人·天循",
+        "EvolvFlag": 0,
+        "EvolvesTo": 0,
+        "EvolvingLv": 0,
+        "FreeForbidden": 0,
+        "Gender": 0,
+        "HP": 0,
+        "ID": 1400896,
+        "PetClass": 0,
+        "RealId": 0,
         "SpAtk": 0,
         "SpDef": 0,
         "Spd": 0,

@@ -5346,10 +5346,13 @@
       "recommendTime": "",
       "sort": 1069,
       "statlog": "H5精灵因子关卡系统功能,幽魅之影·杰格,点击进入关卡",
+      "upgrade": [
+        3
+      ],
       "upgradeHide": "",
-      "upgradeNew": "",
-      "upgradeSort": 0,
-      "upgradeSource": 0,
+      "upgradeNew": "2026_12_11 10:00:00",
+      "upgradeSort": 10,
+      "upgradeSource": 3,
       "weekly": 0,
       "weeklyAdd": 0
     },
@@ -14495,10 +14498,13 @@
       "recommendTime": "",
       "sort": 0,
       "statlog": "",
+      "upgrade": [
+        3
+      ],
       "upgradeHide": "",
-      "upgradeNew": "",
-      "upgradeSort": 0,
-      "upgradeSource": 0,
+      "upgradeNew": "2026_12_11 10:00:00",
+      "upgradeSort": 10,
+      "upgradeSource": 3,
       "weekly": 0,
       "weeklyAdd": 0
     },
@@ -17606,16 +17612,19 @@
       "weeklyAdd": 0
     },
     {
-      "collective": 0,
+      "collective": 1,
       "difficult": 0,
       "fightType": 0,
       "hide": "",
       "id": 622,
       "image": "4048",
-      "isnew": "",
-      "moduleid": 0,
+      "isnew": "1",
+      "menutype": [
+        3
+      ],
+      "moduleid": -150160,
       "monsterid": 4048,
-      "newSort": 0,
+      "newSort": 10,
       "param": "",
       "quality": "",
       "recommendTime": "",
@@ -28634,7 +28643,7 @@
       "hide": "",
       "id": 1039,
       "image": "3994",
-      "isnew": "1",
+      "isnew": "",
       "menutype": [
         3
       ],
@@ -28660,7 +28669,7 @@
       "hide": "",
       "id": 1040,
       "image": "4970",
-      "isnew": "1",
+      "isnew": "",
       "menutype": [
         1
       ],
@@ -28686,7 +28695,7 @@
       "hide": "2026_12_04 10:00:00",
       "id": 1041,
       "image": "4972",
-      "isnew": "1",
+      "isnew": "",
       "menutype": [
         4,
         5
@@ -28740,10 +28749,10 @@
       "hide": "",
       "id": 1043,
       "image": "4971",
-      "isnew": "1",
+      "isnew": "",
       "moduleid": -114191,
       "monsterid": 4971,
-      "newSort": 2,
+      "newSort": 0,
       "param": "",
       "quality": "",
       "recommendTime": "",
@@ -28753,6 +28762,110 @@
       "upgradeNew": "",
       "upgradeSort": 0,
       "upgradeSource": 0,
+      "weekly": 0,
+      "weeklyAdd": 0
+    },
+    {
+      "collective": 1,
+      "difficult": 0,
+      "fightType": 1,
+      "hide": "",
+      "id": 1044,
+      "image": "4973",
+      "isnew": "1",
+      "menutype": [
+        1
+      ],
+      "moduleid": 151,
+      "monsterid": 4973,
+      "newSort": 1,
+      "param": "{Design:270}",
+      "quality": "s",
+      "recommendTime": "",
+      "sort": 100,
+      "statlog": "H5精灵因子关卡系统功能,师澜,点击进入关卡_点击兑换",
+      "upgradeHide": "",
+      "upgradeNew": "",
+      "upgradeSort": 0,
+      "upgradeSource": 0,
+      "weekly": 0,
+      "weeklyAdd": 0
+    },
+    {
+      "collective": 0,
+      "difficult": 0,
+      "fightType": 0,
+      "hide": "",
+      "id": 1045,
+      "image": "4048",
+      "isnew": "",
+      "moduleid": 0,
+      "monsterid": 4048,
+      "newSort": 0,
+      "param": "",
+      "quality": "",
+      "recommendTime": "",
+      "sort": 100,
+      "statlog": "",
+      "upgrade": [
+        3
+      ],
+      "upgradeHide": "",
+      "upgradeNew": "2026_12_11 10:00:00",
+      "upgradeSort": 10,
+      "upgradeSource": 3,
+      "weekly": 0,
+      "weeklyAdd": 0
+    },
+    {
+      "collective": 0,
+      "difficult": 0,
+      "fightType": 0,
+      "hide": "",
+      "id": 1046,
+      "image": "4278",
+      "isnew": "",
+      "moduleid": 0,
+      "monsterid": 4278,
+      "newSort": 0,
+      "param": "",
+      "quality": "",
+      "recommendTime": "",
+      "sort": 100,
+      "statlog": "",
+      "upgrade": [
+        3
+      ],
+      "upgradeHide": "",
+      "upgradeNew": "2026_12_11 10:00:00",
+      "upgradeSort": 10,
+      "upgradeSource": 3,
+      "weekly": 0,
+      "weeklyAdd": 0
+    },
+    {
+      "collective": 0,
+      "difficult": 0,
+      "fightType": 0,
+      "hide": "",
+      "id": 1047,
+      "image": "4012",
+      "isnew": "",
+      "moduleid": 0,
+      "monsterid": 4012,
+      "newSort": 0,
+      "param": "",
+      "quality": "",
+      "recommendTime": "",
+      "sort": 100,
+      "statlog": "",
+      "upgrade": [
+        3
+      ],
+      "upgradeHide": "",
+      "upgradeNew": "2026_12_11 10:00:00",
+      "upgradeSort": 10,
+      "upgradeSource": 3,
       "weekly": 0,
       "weeklyAdd": 0
     }

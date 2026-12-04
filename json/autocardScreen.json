@@ -12,7 +12,7 @@
     },
     {
       "duration": 5,
-      "endTime": 1796349600,
+      "endTime": 1803002400,
       "id": 2,
       "jumpTo": 0,
       "jumpToLink": "https://www.soboten.com/ticketclient/index.html?sysNum=b392d3478d2b49519bb7f5001f98af84&deployId=6479398025e547f08528a71119d63c32",
@@ -32,11 +32,11 @@
     },
     {
       "duration": 5,
-      "endTime": 1796349600,
+      "endTime": 1803002400,
       "id": 4,
       "jumpTo": 520004,
       "jumpToLink": "",
-      "sort": 4,
+      "sort": 100,
       "source": "diduo",
       "startTime": 1781748000
     },
@@ -46,7 +46,7 @@
       "id": 5,
       "jumpTo": 520001,
       "jumpToLink": "",
-      "sort": 5,
+      "sort": 201,
       "source": "battlepass",
       "startTime": 1781748000
     },
@@ -56,19 +56,59 @@
       "id": 6,
       "jumpTo": 520002,
       "jumpToLink": "",
-      "sort": 6,
+      "sort": 202,
       "source": "cardAlbum",
       "startTime": 1781748000
     },
     {
       "duration": 5,
       "endTime": 1796349600,
-      "id": 6,
+      "id": 7,
       "jumpTo": 520008,
       "jumpToLink": "",
-      "sort": 7,
+      "sort": 203,
       "source": "qingdian",
       "startTime": 1781748000
+    },
+    {
+      "duration": 5,
+      "endTime": 1803002400,
+      "id": 8,
+      "jumpTo": 0,
+      "jumpToLink": "",
+      "sort": 4,
+      "source": "s3start",
+      "startTime": 1796349600
+    },
+    {
+      "duration": 5,
+      "endTime": 1803002400,
+      "id": 9,
+      "jumpTo": 520001,
+      "jumpToLink": "",
+      "sort": 204,
+      "source": "s3battlepass",
+      "startTime": 1796349600
+    },
+    {
+      "duration": 5,
+      "endTime": 1803002400,
+      "id": 10,
+      "jumpTo": 520002,
+      "jumpToLink": "",
+      "sort": 205,
+      "source": "s3cardAlbum",
+      "startTime": 1796349600
+    },
+    {
+      "duration": 5,
+      "endTime": 1803002400,
+      "id": 11,
+      "jumpTo": 520008,
+      "jumpToLink": "",
+      "sort": 206,
+      "source": "s3qingdian",
+      "startTime": 1796349600
     }
   ]
 }

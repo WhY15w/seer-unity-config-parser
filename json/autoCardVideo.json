@@ -139,6 +139,286 @@
       "playerId": 4,
       "videoDes": "期待，下一场的表演会更加火热！",
       "videoType": "对局结束-胜利3"
+    },
+    {
+      "Video": "voice_startMatch_1",
+      "id": 21,
+      "playerId": 13,
+      "videoDes": "是谁在呼唤冰雪？",
+      "videoType": "开始匹配1"
+    },
+    {
+      "Video": "voice_startMatch_2",
+      "id": 22,
+      "playerId": 13,
+      "videoDes": "阿克希亚，乐意为您作战",
+      "videoType": "开始匹配2"
+    },
+    {
+      "Video": "voice_match_1",
+      "id": 23,
+      "playerId": 13,
+      "videoDes": "看起来是一场有趣的游戏",
+      "videoType": "匹配成功1"
+    },
+    {
+      "Video": "voice_match_2",
+      "id": 24,
+      "playerId": 13,
+      "videoDes": "和我一同踏上胜利的征途吧",
+      "videoType": "匹配成功2"
+    },
+    {
+      "Video": "voice_gamewaittime",
+      "id": 25,
+      "playerId": 13,
+      "videoDes": "选择正确的道路吧",
+      "videoType": "开始游戏"
+    },
+    {
+      "Video": "voice_scene",
+      "id": 26,
+      "playerId": 13,
+      "videoDes": "冰雪的王者，回应来自群星的呼唤",
+      "videoType": "进入场景"
+    },
+    {
+      "Video": "voice_goldcard",
+      "id": 27,
+      "playerId": 13,
+      "videoDes": "令人惊叹的表现",
+      "videoType": "精灵卡觉醒"
+    },
+    {
+      "Video": "voice_action_1",
+      "id": 28,
+      "playerId": 13,
+      "videoDes": "不可以这么调皮哦",
+      "videoType": "特殊动作1"
+    },
+    {
+      "Video": "voice_action_2",
+      "id": 29,
+      "playerId": 13,
+      "videoDes": "要观赏一场雪的魔术吗？",
+      "videoType": "特殊动作2"
+    },
+    {
+      "Video": "voice_action_3",
+      "id": 30,
+      "playerId": 13,
+      "videoDes": "让我听听你的谏言",
+      "videoType": "特殊动作3"
+    },
+    {
+      "Video": "voice_gameStart_1",
+      "id": 31,
+      "playerId": 13,
+      "videoDes": "王予以战，王赐以战！",
+      "videoType": "战斗开始1"
+    },
+    {
+      "Video": "voice_gameStart_2",
+      "id": 32,
+      "playerId": 13,
+      "videoDes": "是时候见识冰雪的力量了！",
+      "videoType": "战斗开始2"
+    },
+    {
+      "Video": "voice_battleWin_1",
+      "id": 33,
+      "playerId": 13,
+      "videoDes": "胜利的味道，真让人安心呢",
+      "videoType": "战斗结束-胜利1"
+    },
+    {
+      "Video": "voice_battleWin_2",
+      "id": 34,
+      "playerId": 13,
+      "videoDes": "一场完美的演出",
+      "videoType": "战斗结束-胜利2"
+    },
+    {
+      "Video": "voice_battleRound_1",
+      "id": 35,
+      "playerId": 13,
+      "videoDes": "势均力敌的战斗",
+      "videoType": "战斗结束-平局"
+    },
+    {
+      "Video": "voice_battleLose_1",
+      "id": 36,
+      "playerId": 13,
+      "videoDes": "冰霜的血脉，永不屈服",
+      "videoType": "战斗结束-失败1"
+    },
+    {
+      "Video": "voice_battleLose_2",
+      "id": 37,
+      "playerId": 13,
+      "videoDes": "寒冷使我忘却败北，勇气将带给我新的力量",
+      "videoType": "战斗结束-失败2"
+    },
+    {
+      "Video": "voice_finalWin",
+      "id": 38,
+      "playerId": 13,
+      "videoDes": "塞西利亚最美丽的寒冬之花，绽放吧！",
+      "videoType": "对局结束-胜利1"
+    },
+    {
+      "Video": "voice_scoreUp_1",
+      "id": 39,
+      "playerId": 13,
+      "videoDes": "这就是冰雪的力量！",
+      "videoType": "对局结束-胜利2"
+    },
+    {
+      "Video": "voice_scoreUp_2",
+      "id": 40,
+      "playerId": 13,
+      "videoDes": "霜雪铸冠！寒冰回眸！",
+      "videoType": "对局结束-胜利3"
+    },
+    {
+      "Video": "voice_startMatch_1",
+      "id": 41,
+      "playerId": 20,
+      "videoDes": "要出发了吗？",
+      "videoType": "开始匹配1"
+    },
+    {
+      "Video": "voice_startMatch_2",
+      "id": 42,
+      "playerId": 20,
+      "videoDes": "这次的敌人是谁",
+      "videoType": "开始匹配2"
+    },
+    {
+      "Video": "voice_match_1",
+      "id": 43,
+      "playerId": 20,
+      "videoDes": "是时候履行英雄之责了",
+      "videoType": "匹配成功1"
+    },
+    {
+      "Video": "voice_match_2",
+      "id": 44,
+      "playerId": 20,
+      "videoDes": "要来了。",
+      "videoType": "匹配成功2"
+    },
+    {
+      "Video": "voice_gamewaittime",
+      "id": 45,
+      "playerId": 20,
+      "videoDes": "选择正确的道路吧",
+      "videoType": "开始游戏"
+    },
+    {
+      "Video": "voice_scene",
+      "id": 46,
+      "playerId": 20,
+      "videoDes": "抵达战场。",
+      "videoType": "进入场景"
+    },
+    {
+      "Video": "voice_goldcard",
+      "id": 47,
+      "playerId": 20,
+      "videoDes": "看起来你获得了新的力量。",
+      "videoType": "精灵卡觉醒"
+    },
+    {
+      "Video": "voice_action_1",
+      "id": 48,
+      "playerId": 20,
+      "videoDes": "诛尽…邪祟！",
+      "videoType": "特殊动作1"
+    },
+    {
+      "Video": "voice_action_2",
+      "id": 49,
+      "playerId": 20,
+      "videoDes": "乘光而起。",
+      "videoType": "特殊动作2"
+    },
+    {
+      "Video": "voice_action_3",
+      "id": 50,
+      "playerId": 20,
+      "videoDes": "圣光所指，即剑之所向。",
+      "videoType": "特殊动作3"
+    },
+    {
+      "Video": "voice_gameStart_1",
+      "id": 51,
+      "playerId": 20,
+      "videoDes": "阵列已定，迎战。",
+      "videoType": "战斗开始1"
+    },
+    {
+      "Video": "voice_gameStart_2",
+      "id": 52,
+      "playerId": 20,
+      "videoDes": "这一战，我不会有所保留。",
+      "videoType": "战斗开始2"
+    },
+    {
+      "Video": "voice_battleWin_1",
+      "id": 53,
+      "playerId": 20,
+      "videoDes": "有兴趣加入英雄圣殿吗？",
+      "videoType": "战斗结束-胜利1"
+    },
+    {
+      "Video": "voice_battleWin_2",
+      "id": 54,
+      "playerId": 20,
+      "videoDes": "做得不错。",
+      "videoType": "战斗结束-胜利2"
+    },
+    {
+      "Video": "voice_battleRound_1",
+      "id": 55,
+      "playerId": 20,
+      "videoDes": "嗯，是个值得敬佩的对手。",
+      "videoType": "战斗结束-平局"
+    },
+    {
+      "Video": "voice_battleLose_1",
+      "id": 56,
+      "playerId": 20,
+      "videoDes": "畅快的一战。",
+      "videoType": "战斗结束-失败1"
+    },
+    {
+      "Video": "voice_battleLose_2",
+      "id": 57,
+      "playerId": 20,
+      "videoDes": "我的剑，认可了你。",
+      "videoType": "战斗结束-失败2"
+    },
+    {
+      "Video": "voice_finalWin",
+      "id": 58,
+      "playerId": 20,
+      "videoDes": "以英雄之名！",
+      "videoType": "对局结束-胜利1"
+    },
+    {
+      "Video": "voice_scoreUp_1",
+      "id": 59,
+      "playerId": 20,
+      "videoDes": "嗯，不错的结果。",
+      "videoType": "对局结束-胜利2"
+    },
+    {
+      "Video": "voice_scoreUp_2",
+      "id": 60,
+      "playerId": 20,
+      "videoDes": "有所收获。",
+      "videoType": "对局结束-胜利3"
     }
   ]
 }

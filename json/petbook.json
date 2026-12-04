@@ -1357,8 +1357,8 @@
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 4970,
-            "ImageID": 4970,
+            "ID": 4973,
+            "ImageID": 4973,
             "Label": 0,
             "Redirect": "module",
             "monID": 0,
@@ -1367,22 +1367,22 @@
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 4971,
-            "ImageID": 4971,
+            "ID": 895,
+            "ImageID": 1400895,
             "Label": 0,
             "Redirect": "module",
-            "monID": 0,
-            "type": 0
+            "monID": 4870,
+            "type": 1
           },
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 4972,
-            "ImageID": 4972,
+            "ID": 896,
+            "ImageID": 1400896,
             "Label": 0,
             "Redirect": "module",
-            "monID": 0,
-            "type": 0
+            "monID": 3847,
+            "type": 1
           }
         ]
       }
@@ -25482,7 +25482,7 @@
         "DefName": "幻境界神",
         "Features": "幻境界皇的完全体，可以压缩空间产生超巨级能量，瞬间毁灭一切！",
         "ID": 4048,
-        "Target": ""
+        "Target": "150160"
       },
       {
         "DefName": "狸狸",
@@ -31015,6 +31015,12 @@
         "Features": "2026年包月精灵，万象录之《剪接灵魂之人》。他是过去阿派罗尼亚的著名导演，对摄影有着独到的艺术造诣，只可惜没能导演出属于自己的结局。",
         "ID": 4972,
         "Target": "121000"
+      },
+      {
+        "DefName": "师澜",
+        "Features": "师澜目前的职责是瓦伊图普的祭司，然而在前代塔普娜在世的时候，他是一名护卫，更早之前，他是海防队的队员。",
+        "ID": 4973,
+        "Target": "153201/1044"
       },
       {
         "DefName": "镇世神岳·玄武",
