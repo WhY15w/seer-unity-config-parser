@@ -3424,7 +3424,7 @@
       "health": 2,
       "id": 143,
       "isUse": 1,
-      "level": 2,
+      "level": 1,
       "name": "奈加恩",
       "nature": 15,
       "picID": 518,
@@ -6265,7 +6265,7 @@
       "type": 1
     },
     {
-      "BuffId": "10151|10349",
+      "BuffId": "10355|10349",
       "BuffParam": "1_20052|20052_4_4",
       "CountNum": 0,
       "CountType": 0,
@@ -6337,7 +6337,7 @@
       "type": 1
     },
     {
-      "BuffId": "10151|10350",
+      "BuffId": "10355|10350",
       "BuffParam": "1_20054|20054_1",
       "CountNum": 0,
       "CountType": 0,
@@ -9952,7 +9952,7 @@
       "health": 4,
       "id": 10143,
       "isUse": 1,
-      "level": 2,
+      "level": 1,
       "name": "奈加恩",
       "nature": 15,
       "picID": 518,
@@ -12793,7 +12793,7 @@
       "type": 1
     },
     {
-      "BuffId": "10151|10349|10349",
+      "BuffId": "10355|10349|10349",
       "BuffParam": "1_20053|20052_8_8|20053_8_8",
       "CountNum": 0,
       "CountType": 0,
@@ -12865,7 +12865,7 @@
       "type": 1
     },
     {
-      "BuffId": "10151|10350",
+      "BuffId": "10355|10350",
       "BuffParam": "1_20054|20054_2",
       "CountNum": 0,
       "CountType": 0,

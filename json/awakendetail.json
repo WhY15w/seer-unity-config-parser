@@ -1107,6 +1107,47 @@
         "Advances": {
           "AdvEffect": {
             "Des": "",
+            "Id": 2176
+          },
+          "AdvType": 0,
+          "MonsterId": 3994,
+          "Race": {
+            "NewRace": [
+              183,
+              160,
+              115,
+              80,
+              115,
+              137
+            ],
+            "OldRace": [
+              169,
+              146,
+              113,
+              70,
+              113,
+              134
+            ]
+          },
+          "exMove": {
+            "ExtraMoves": 38678
+          },
+          "spMove": {
+            "SpMoves": [
+              38676,
+              29539,
+              38677
+            ]
+          }
+        },
+        "ID": 28,
+        "NewEffID": 2579,
+        "OldEffID": 1590
+      },
+      {
+        "Advances": {
+          "AdvEffect": {
+            "Des": "",
             "Id": 638
           },
           "AdvType": 0,

@@ -4959,10 +4959,10 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]反转自身能力下降状态，反转成功则对手[color=#57c975]{0}[/color]",
+        "analyze": "[sprite name=iconHit]反转自身能力下降状态，反转成功令对手[color=#57c975]{0}[/color]",
         "argsNum": 1,
         "id": 733,
-        "info": "反转自身能力下降状态，反转成功则对手{0}",
+        "info": "反转自身能力下降状态，反转成功令对手{0}",
         "key": "",
         "param": [
           1,
@@ -18279,10 +18279,10 @@
         "type": 0
       },
       {
-        "analyze": "[sprite name=iconHit]{0}回合内对手造成的[color=#52a5f2]固定伤害[/color]和[color=#52a5f2]百分比伤害[/color]减少{1}%",
+        "analyze": "[sprite name=iconHit]{0}回合内对手造成的[color=#52a5f2]固定伤害[/color]、[color=#52a5f2]百分比伤害[/color]减少{1}%",
         "argsNum": 2,
         "id": 2228,
-        "info": "{0}回合内对手造成的固定伤害和百分比伤害减少{1}%",
+        "info": "{0}回合内对手造成的固定伤害、百分比伤害减少{1}%",
         "key": "",
         "type": 0
       },
@@ -21947,6 +21947,70 @@
         "argsNum": 3,
         "id": 2634,
         "info": "对手为自身天敌或自身为对手天敌时，自身下{0}次受到高于{1}的攻击伤害后保留{2}点体力",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]取消本次攻击的[color=#52a5f2]致命一击[/color]，取消成功则自身下1次攻击必定打出[color=#52a5f2]致命一击[/color]，若[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]则攻击后附加对手最大体力30%的[color=#52a5f2]百分比伤害[/color]",
+        "argsNum": 0,
+        "id": 2635,
+        "info": "取消本次攻击的致命一击，取消成功则自身下1次攻击必定打出致命一击，若致命一击来源中包含狂怒之雷则攻击后附加对手最大体力30%的百分比伤害",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若自身上回合使用了攻击技能且未造成攻击伤害，则对手{0}回合内属性[color=#52a5f2]技能无效[/color]",
+        "argsNum": 1,
+        "id": 2636,
+        "info": "若自身上回合使用了攻击技能且未造成攻击伤害，则对手{0}回合内属性技能无效",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]为对手附加{0}层[color=#f35555]鸣銮之罚[/color]，溢出时自身下{1}回合攻击无视对手[color=#52a5f2]攻击免疫效果[/color]",
+        "argsNum": 2,
+        "id": 2637,
+        "info": "为对手附加{0}层鸣銮之罚，溢出时自身下{1}回合攻击无视对手攻击免疫效果",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]自身最大体力高于对手体力时[color=#52a5f2]技能先制[/color]+1",
+        "argsNum": 0,
+        "id": 2638,
+        "info": "自身最大体力高于对手体力时先制+1",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]每次在场限1次，[color=#57c975]攻击结束时[/color]，若本次攻击打出了[color=#52a5f2]致命一击[/color]且[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]，则每有1个来源触发1次对手[color=#f35555]鸣銮之罚[/color]的效果，对手体力为0时[color=#f35555]鸣銮之罚[/color]中的[color=#52a5f2]百分比伤害[/color]改为于下次战斗阶段结束后附加",
+        "argsNum": 0,
+        "id": 2639,
+        "info": "每次在场限1次，攻击结束时，若本次攻击打出了致命一击且致命一击来源中包含狂怒之雷，则每有1个来源触发1次对手鸣銮之罚的效果，对手体力为0时鸣銮之罚中的百分比伤害改为于下次战斗阶段结束后附加",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]消除对手[color=#52a5f2]回合类效果[/color]，消除成功自身恢复全部PP值",
+        "argsNum": 0,
+        "id": 2653,
+        "info": "消除对手回合类效果，消除成功自身恢复全部PP值",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若打出[color=#52a5f2]致命一击[/color]则每有{0}个[color=#52a5f2]致命一击来源[/color]自身免疫下{1}次受到的异常状态",
+        "argsNum": 2,
+        "id": 2654,
+        "info": "若打出致命一击则每有{0}个致命一击来源自身免疫下{1}次受到的异常状态",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]若自身上次攻击技能的[color=#52a5f2]致命一击来源[/color]中包含[color=#f35555]狂怒之雷[/color]则对手{0}回合内属性[color=#52a5f2]技能无效[/color]，[color=#52a5f2]致命一击来源[/color]数[color=#52a5f2]达到[/color]{1}时回合数+{2}",
+        "argsNum": 3,
+        "id": 2655,
+        "info": "若自身上次攻击技能的致命一击来源中包含狂怒之雷则对手{0}回合内属性技能无效，致命一击来源数达到{1}时回合数+{2}",
         "key": "",
         "type": 0
       }
