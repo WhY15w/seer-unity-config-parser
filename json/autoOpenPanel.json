@@ -827,6 +827,30 @@
       "param3": "",
       "startTime": "2026_11_06 10:00:00",
       "state": 1
+    },
+    {
+      "actionName": "2027年费拍脸",
+      "controller": "AutoOpenEveryLogin",
+      "endTime": "2027_2_28 10:00:00",
+      "id": 71,
+      "moduleId": 1356,
+      "param1": "YearsVip2027AlertPanel",
+      "param2": "",
+      "param3": "",
+      "startTime": "2026_12_31 10:00:00",
+      "state": 1
+    },
+    {
+      "actionName": "2027年费PV",
+      "controller": "AutoOpenLocalOnce",
+      "endTime": "2027_2_28 10:00:00",
+      "id": 72,
+      "moduleId": 1358,
+      "param1": "YearsVip2027PV",
+      "param2": "",
+      "param3": "",
+      "startTime": "2026_12_31 10:00:00",
+      "state": 1
     }
   ]
 }

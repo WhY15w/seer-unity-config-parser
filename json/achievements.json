@@ -19138,6 +19138,20 @@
                     "proicon": 1531,
                     "title": "圣光先驱者",
                     "titleColor": "0xFFFFFF"
+                  },
+                  {
+                    "AbilityTitle": 0,
+                    "AchievementPoint": 10,
+                    "Desc": "购买2027年费先遣礼包至尊档位并且成为2027年费后获得",
+                    "ID": 18,
+                    "SpeNameBonus": 615,
+                    "Threshold": "18",
+                    "abtext": "",
+                    "achName": "碧海先驱",
+                    "hide": 0,
+                    "proicon": 1539,
+                    "title": "碧海先驱",
+                    "titleColor": "0xFFFFFF"
                   }
                 ],
                 "_text": "",

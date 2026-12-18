@@ -1357,8 +1357,8 @@
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 4974,
-            "ImageID": 4974,
+            "ID": 4975,
+            "ImageID": 4975,
             "Label": 0,
             "Redirect": "module",
             "monID": 0,
@@ -1367,21 +1367,41 @@
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 897,
-            "ImageID": 1400897,
+            "ID": 4976,
+            "ImageID": 4976,
             "Label": 0,
             "Redirect": "module",
-            "monID": 3994,
-            "type": 1
+            "monID": 0,
+            "type": 0
           },
           {
             "Desc": "",
             "Go": "app/FinalActivityPanel",
-            "ID": 898,
-            "ImageID": 1400898,
+            "ID": 4977,
+            "ImageID": 4977,
             "Label": 0,
             "Redirect": "module",
-            "monID": 4853,
+            "monID": 0,
+            "type": 0
+          },
+          {
+            "Desc": "",
+            "Go": "app/FinalActivityPanel",
+            "ID": 4978,
+            "ImageID": 4978,
+            "Label": 0,
+            "Redirect": "module",
+            "monID": 0,
+            "type": 0
+          },
+          {
+            "Desc": "",
+            "Go": "app/FinalActivityPanel",
+            "ID": 899,
+            "ImageID": 1400899,
+            "Label": 0,
+            "Redirect": "module",
+            "monID": 3311,
             "type": 1
           }
         ]
@@ -23142,7 +23162,7 @@
         "DefName": "异星装甲·赛伯斯特",
         "Features": "X战队之赛伯斯特完全体形态，身上的炮台有着强大的进攻火力，具备丰富的战斗经验！",
         "ID": 3652,
-        "Target": ""
+        "Target": "150163"
       },
       {
         "DefName": "德马斯克",
@@ -25494,7 +25514,7 @@
         "DefName": "时空界神",
         "Features": "时空界皇的完全体，于繁星万象间穿梭，于时空寰宇间游弋！",
         "ID": 4050,
-        "Target": ""
+        "Target": "150164"
       },
       {
         "DefName": "TSP",
@@ -31027,6 +31047,30 @@
         "Features": "多尔西斯被拉卡伊人称为“最强的械灵战士”，它击坠过无数全副武装的瓦卡，也率领械灵侵入过法卡洛亚城。",
         "ID": 4974,
         "Target": "153201/1048"
+      },
+      {
+        "DefName": "腐髑·卡德维尔",
+        "Features": "卡德维尔与多尔西斯一同诞生，或许可以将它们称之为兄弟。卡德维尔有着厚重的装甲，并使用传送能力令一整支械灵部队神出鬼没。",
+        "ID": 4975,
+        "Target": "153201/1053"
+      },
+      {
+        "DefName": "神代·魔焰猩猩",
+        "Features": "魔焰猩猩在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它焚烧一切污浊！",
+        "ID": 4976,
+        "Target": "520015"
+      },
+      {
+        "DefName": "神代·鲁斯王",
+        "Features": "鲁斯王在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它淹没一切邪恶！",
+        "ID": 4977,
+        "Target": "520015"
+      },
+      {
+        "DefName": "神代·丽莎布布",
+        "Features": "丽莎布布在神代禁忌元素后实力进一步暴涨，充盈的元素之力将助它摧毁一切障碍！",
+        "ID": 4978,
+        "Target": "520015"
       },
       {
         "DefName": "镇世神岳·玄武",
