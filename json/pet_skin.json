@@ -14873,7 +14873,7 @@
         "Go": "",
         "GoType": "",
         "ID": 828,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3586,
         "Name": "破晓者·英卡洛斯",
         "SkinKind": [
@@ -14891,7 +14891,7 @@
         "Go": "",
         "GoType": "",
         "ID": 829,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4358,
         "Name": "极速抢修·杰特洛",
         "SkinKind": [
@@ -14909,7 +14909,7 @@
         "Go": "",
         "GoType": "",
         "ID": 830,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3886,
         "Name": "凛夜将至·柯尔德",
         "SkinKind": [
@@ -14927,7 +14927,7 @@
         "Go": "",
         "GoType": "",
         "ID": 831,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4629,
         "Name": "荣光之约·蒙鲁特",
         "SkinKind": [
@@ -15089,7 +15089,7 @@
         "Go": "",
         "GoType": "",
         "ID": 840,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4911,
         "Name": "星际领航员·艾欧丽娅",
         "SkinKind": [
@@ -15143,7 +15143,7 @@
         "Go": "",
         "GoType": "",
         "ID": 843,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 3940,
         "Name": "傲世飞将·吕布",
         "SkinKind": [
@@ -15233,7 +15233,7 @@
         "Go": "",
         "GoType": "",
         "ID": 848,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4915,
         "Name": "古典艺术·西曼德妮",
         "SkinKind": [
@@ -15251,7 +15251,7 @@
         "Go": "",
         "GoType": "",
         "ID": 849,
-        "Jumptarget": 114195,
+        "Jumptarget": 0,
         "MonID": 4908,
         "Name": "偶像叛客·蕊沃尔",
         "SkinKind": [
@@ -16164,6 +16164,24 @@
           }
         ],
         "Type": 0
+      },
+      {
+        "Go": "app/FinalActivityPanel",
+        "GoType": "module",
+        "ID": 900,
+        "Jumptarget": 114196,
+        "MonID": 4599,
+        "Name": "织夜寻鹿·索杰德尔",
+        "SkinKind": [
+          {
+            "ID": 1,
+            "LifeTime": 0,
+            "SkinType": 11,
+            "Type": 2,
+            "Year": 0
+          }
+        ],
+        "Type": 8
       }
     ]
   }

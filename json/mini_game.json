@@ -101,6 +101,13 @@
       "path": "Assets/Game/Prefabs/brickBreakerGame/scenes/BrickBreakerBattle.unity",
       "realId": 1,
       "type": 6
+    },
+    {
+      "health": 1,
+      "id": 15,
+      "path": "Assets/Game/Prefabs/swordcoral/scenes/SwordcoralBattle.unity",
+      "realId": 1,
+      "type": 7
     }
   ]
 }

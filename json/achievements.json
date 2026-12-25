@@ -8667,6 +8667,20 @@
                     "proicon": 1538,
                     "title": "无心空骸",
                     "titleColor": "0xFFFFFF"
+                  },
+                  {
+                    "AbilityTitle": 0,
+                    "AchievementPoint": 10,
+                    "Desc": "通关S-汐洛【地狱难度】关卡获得",
+                    "ID": 21,
+                    "SpeNameBonus": 616,
+                    "Threshold": "21",
+                    "abtext": "",
+                    "achName": "因果溯源",
+                    "hide": 0,
+                    "proicon": 1540,
+                    "title": "因果溯源",
+                    "titleColor": "0xFFFFFF"
                   }
                 ],
                 "_text": "",

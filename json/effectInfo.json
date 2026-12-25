@@ -21991,6 +21991,110 @@
         "type": 0
       },
       {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 0,
+        "id": 2640,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 2,
+        "id": 2641,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 4,
+        "id": 2642,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 2,
+        "id": 2643,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 5,
+        "id": 2644,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 2,
+        "id": 2645,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 0,
+        "id": 2646,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 3,
+        "id": 2647,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 2,
+        "id": 2648,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]",
+        "argsNum": 0,
+        "id": 2649,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconInherent]",
+        "argsNum": 0,
+        "id": 2650,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 2,
+        "id": 2651,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
+        "analyze": "[sprite name=iconHit]",
+        "argsNum": 0,
+        "id": 2652,
+        "info": "",
+        "key": "",
+        "type": 0
+      },
+      {
         "analyze": "[sprite name=iconHit]消除对手[color=#52a5f2]回合类效果[/color]，消除成功自身恢复全部PP值",
         "argsNum": 0,
         "id": 2653,
